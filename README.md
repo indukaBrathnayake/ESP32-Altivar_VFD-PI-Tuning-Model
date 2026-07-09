@@ -1,4 +1,4 @@
-# ESP32 VFD Tank Level PI Control — Ziegler-Nichols Tuning Lab
+# ESP32 VFD Tank Level PI Control - Ziegler-Nichols Tuning Lab
 
 An interactive laboratory rig for the **Department of Electrical and Electronic Engineering, University of Peradeniya**. An ESP32 controls a **Schneider ATV312HU22N4** (2.2 kW) variable frequency drive over **Modbus RTU (RS485)** to run a pump that fills a water tank. Students can operate the pump manually, tune a PI controller by hand, or run an automatic **Ziegler-Nichols step-response test** that identifies the plant and calculates the PI gains for them.
 
